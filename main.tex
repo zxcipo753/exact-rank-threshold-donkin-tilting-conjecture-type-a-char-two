@@ -27,7 +27,9 @@
 \widowpenalty=10000
 \setlength{\emergencystretch}{1em}
 \title{The exact rank threshold for Donkin's tilting module conjecture in type \(A\) in characteristic two}
-\author{Qian Peng\thanks{Corresponding author: \texttt{qianpeng@student.unimelb.edu.au}} \and Peiwei Wu}
+\author{Qian Peng\thanks{Corresponding author.
+\href{mailto:qianpeng@student.unimelb.edu.au}{\texttt{qianpeng@student.unimelb.edu.au}}.}
+\and Peiwei Wu}
 \date{December 29, 2026}
 
 \begin{document}
@@ -71,7 +73,9 @@ These copies occur in addition to \(Q_1(0)\). For \(N=10,12,14,16\) we leave ope
 \subsection*{Background and the multiplicity problem}
 Bendel, Nakano, Pillen and Sobaje proved the conjecture for \(A_1,A_2,A_3\) at all primes \cite[\S5]{I} and established the general bound \(p\ge 2h-4\) in terms of the Coxeter number \cite[Theorem 3.5.1]{III}. Their Levi subgroup argument \cite[Theorems 2.5.1 and 2.6.1]{II} propagates failures to larger diagrams. In type \(A\) they also relate the conjecture to composition multiplicities for Schur algebras \cite[\S5.3]{R}. The uniform prime bound does not reach either of the two adjacent ranks considered here, where \(h=7,8\).
 
-In characteristic three the first failing rank is five \cite{PW}. The same work proves the positive assertion for \(A_5\) in characteristic two. The calculation below uses the same distinction between infinitesimal and rational highest vectors. We give the arguments in characteristic two, including a proof for all ranks below six by descent from \(A_6\). In particular no lower-rank computation from \cite{PW} is needed.
+Bendel, Nakano, Pillen and Sobaje verified the case \(A_4\) at \(p=2\) in \cite[Theorem 5.1.1]{IV}. Their Conjecture~4.2.1 predicts validity in type \(A\) at every prime. We use neither that calculation nor the Levi coefficient comparison of their Proposition~5.2.1.
+
+Peng and Wu proved the rank threshold in characteristic three and the case \(A_5\) in characteristic two \cite[Theorem 2]{PW}. We rederive the projection, transfer and pairing of \cite[\S3, Lemmas 3--5]{PW} in characteristic two. The calculation in rank six gives the smaller ranks by descent. In rank seven we isolate the contribution of \(T(2\rho)\) by excluding all other intermediate labels except one.
 
 To see the issue with counting, consider \(\SL_8\). In the whole Steinberg square there are 132 copies of the projective in \eqref{eq:hat}. Exactly 98 come from rational summands with the same highest weight as this projective. Four further summands each contribute eight copies, the dimension of the diagonal subspace of \(\operatorname{End}(k^8)\). The difference
 \[
@@ -355,7 +359,7 @@ At \(b\) we have \(r_b=g_b\), so \(m(x,b)=0\). A dominant shift need not belong 
 
 \section{Changing the rank and the kernel}\label{sec:face}
 
-The Levi argument of \cite[\S\S2.5--2.6]{II} compares the top faces of tilting modules and projectives. To count the extra copies we need a comparison at a specified lower weight, including its shift. We derive it directly from Proposition~\ref{prop:ranks}. A subscript \(N\) now indicates the ambient group \(\SL_N\).
+Donkin's Levi results \cite[Propositions 1.5(ii) and 2.7]{D} underlie the comparison of the top faces of tilting modules and projectives in \cite[\S\S2.5--2.6]{II}. To count the extra copies we need a comparison at a specified lower weight, including its shift. We derive it directly from Proposition~\ref{prop:ranks}. A subscript \(N\) now indicates the ambient group \(\SL_N\).
 
 \begin{proposition}\label{prop:face}
 Let \(2\le M<N\) and \(J=\{1,\ldots,M-1\}\). Write \(\bar u\) for the first \(M-1\) Dynkin coordinates of \(u\). If \(u,v\) are dominant and \(u-v\) is a nonnegative integral combination of the simple roots indexed by \(J\), then
@@ -414,6 +418,8 @@ For an exterior tensor a basis consists of lists of subsets of the prescribed co
 
 For \(\St\) the top lift is \((N-1,N-2,\ldots,0)\). The restricted PBW basis consists of the products of the \(F_{ij}\) in increasing lexicographic order from left to right, with exponents zero or one, acting on \(s_+\). For a desired tuple \(w\) choose \(N-1-w_1\) pairs starting at 1, subtract their incoming units from the remaining entries and recurse on the last \(N-1\) indices. This gives every basis word once. It also fixes the order of the coordinates in the certificate by taking subsets in lexicographic order at each stage.
 
+In the four masks of Section~\ref{sec:cert}, bit zero is the least significant bit and indexes the first basis vector. The masks \(v,\gamma,\ell\) use the PBW basis of \(V_a\). For \(\alpha\) we concatenate the target bases of \(K\) in increasing order of \(i\), and for each \(i\) in increasing order of \(e\), using the same PBW enumeration within each nonzero target. Zero rows within a target are retained.
+
 \subsection{Operators and elimination}
 
 Move a matrix unit \(X\) to the right through the first lowering letter \(B\) by \(XB=BX+[X,B]\), using
@@ -461,7 +467,10 @@ Indeed the program uses the stack of \((E_i^{(q)}:V_{a-q\alpha_i}\to V_a)^\tr Z\
 The program checks the finite ranks, interval lists, subtractions and mask identities. The interpretation of the ranks, the comparison for arbitrary \(N\) and the passage to higher kernels are mathematical arguments in the preceding sections.
 
 \section*{Author contributions and use of AI}
-Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
+\begingroup
+\hyphenpenalty=10000
+Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
+\par\endgroup
 
 \begingroup
 \small
@@ -482,6 +491,11 @@ C.~P. Bendel, D.~K. Nakano, C. Pillen and P. Sobaje,
 \doi{10.1016/j.jalgebra.2023.07.001}{On Donkin's Tilting Module Conjecture III: New generic lower bounds},
 \emph{J. Algebra} \textbf{655} (2024), 95--109.
 
+\bibitem[BNPS4]{IV}
+C.~P. Bendel, D.~K. Nakano, C. Pillen and P. Sobaje,
+\emph{On Donkin's Tilting Module Conjecture IV: New Frontiers},
+preprint (2026), \href{https://arxiv.org/abs/2609.13483}{arXiv:2609.13483}.
+
 \bibitem[R]{R}
 C.~P. Bendel, D.~K. Nakano, C. Pillen and P. Sobaje,
 \doi{10.1016/j.jpaa.2026.108314}{Restricting rational modules to Frobenius kernels},
@@ -497,7 +511,7 @@ second edition, Mathematical Surveys and Monographs \textbf{107},
 American Mathematical Society, Providence, RI, 2003.
 
 \bibitem[PW]{PW}
-Q. Peng and P. Wu, \emph{A counterexample to Donkin's tilting module conjecture in type \(A\)}, preprint (2026), \doi{10.5281/zenodo.25735288}{doi:10.5281/zenodo.25735288}.
+Q. Peng and P. Wu, \emph{A counterexample to Donkin's tilting module conjecture in type \(A\)}, preprint (2026), \doi{10.5281/zenodo.25737822}{doi:10.5281/zenodo.25737822}.
 \end{thebibliography}
 \endgroup
 \end{document}
