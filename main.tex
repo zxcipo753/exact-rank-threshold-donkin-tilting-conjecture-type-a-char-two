@@ -466,12 +466,18 @@ Indeed the program uses the stack of \((E_i^{(q)}:V_{a-q\alpha_i}\to V_a)^\tr Z\
 
 The program checks the finite ranks, interval lists, subtractions and mask identities. The interpretation of the ranks, the comparison for arbitrary \(N\) and the passage to higher kernels are mathematical arguments in the preceding sections.
 
+\section*{Formalization}
+The Lean~4 development \texttt{Donkin} proves the ranks of the supplied binary matrices and the corresponding restricted ranks over fields of characteristic two. In the original coordinates it verifies the four masks and proves that \(Zv\ne Zw\) for every \(w\in\ker K\). In adapted coordinates it proves that the quotient of the two nested images has dimension one. The Python checks construct the matrices from root actions and compare the two coordinate systems.
+
+Lean also verifies the finite weight lists and parts of the Levi face argument. The rank-six induction assumes support, reversal symmetry, an expansion bound and the conditional tensor rule. The rank-seven subtraction assumes the multiplicity expansion, the identification of \(g_b\) with the measured rank and of \(m(b,a)\) with the diagonal dimension, bounds at the three restricted intermediate labels and a necessary condition for the other contributions. The interpretation of these data in terms of rational modules and the passage to higher kernels remain in the paper. None of the ten numbered results has a complete Lean proof.
+
 \section*{Author contributions and use of AI}
 \begingroup
 \hyphenpenalty=10000
-Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, verification scripting, and manuscript drafting.
+Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, reviewed and revised the manuscript and the Lean 4 formalization scope, and take responsibility for the content of the paper. AI assistants (Antigravity and Codex) contributed to proof exploration, Lean 4 formalization, verification scripting, and manuscript drafting.
 \par\endgroup
 
+\clearpage
 \begingroup
 \small
 \begin{thebibliography}{BNPS4}
