@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "Please cite the article below when using these verification data."
+type: dataset
+title: "The exact rank threshold for Donkin's tilting module conjecture in type A in characteristic two"
+version: "1.0.0"
+date-released: "2026-12-29"
+repository-code: "https://github.com/zxcipo753/exact-rank-threshold-donkin-tilting-conjecture-type-a-char-two"
+authors:
+  - given-names: Qian
+    family-names: Peng
+    email: qianpeng@student.unimelb.edu.au
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+  - given-names: Peiwei
+    family-names: Wu
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+contact:
+  - given-names: Qian
+    family-names: Peng
+    email: qianpeng@student.unimelb.edu.au
+preferred-citation:
+  type: article
+  title: "The exact rank threshold for Donkin's tilting module conjecture in type A in characteristic two"
+  authors:
+    - given-names: Qian
+      family-names: Peng
+      email: qianpeng@student.unimelb.edu.au
+      orcid: "https://orcid.org/0009-0009-2486-2485"
+    - given-names: Peiwei
+      family-names: Wu
+      orcid: "https://orcid.org/0009-0008-3096-1669"
+  year: 2026
+  month: 12
+  version: "1.0.0"
+  date-released: "2026-12-29"
+  repository-code: "https://github.com/zxcipo753/exact-rank-threshold-donkin-tilting-conjecture-type-a-char-two"

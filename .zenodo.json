@@ -1,0 +1,33 @@
+{
+  "title": "The exact rank threshold for Donkin's tilting module conjecture in type A in characteristic two",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.0",
+  "publication_date": "2026-12-29",
+  "creators": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485"
+    },
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669"
+    }
+  ],
+  "description": "<p>For each Frobenius kernel of SL<sub>n+1</sub> over an algebraically closed field of characteristic two, Donkin's tilting module conjecture holds for all restricted labels of that kernel if and only if n ≤ 6. For the first kernel the zero label fails in every rank n ≥ 7. In SL<sub>8</sub>, the restriction of T(2ρ) contains exactly two copies of the projective cover with Dynkin label 1100011. We compute projective and rational tilting multiplicities from a single bilinear form on a weight space. Subtracting the contributions of lower tilting summands proves the positive result in rank six and isolates the two copies in rank seven. A comparison on a Levi face gives at least 2 × C(n+1, 8) copies at the corresponding label in every larger rank.</p>",
+  "keywords": [
+    "tilting modules",
+    "Frobenius kernels",
+    "Steinberg module",
+    "special linear groups",
+    "modular representation theory"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zxcipo753/exact-rank-threshold-donkin-tilting-conjecture-type-a-char-two",
+      "scheme": "url",
+      "relation": "isIdenticalTo"
+    }
+  ]
+}
