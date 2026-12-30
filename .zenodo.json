@@ -2,7 +2,7 @@
   "title": "The exact rank threshold for Donkin's tilting module conjecture in type A in characteristic two",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "publication_date": "2026-12-29",
   "creators": [
     {
@@ -21,20 +21,21 @@
       "type": "ContactPerson"
     }
   ],
-  "description": "For each Frobenius kernel of SL(n+1) over an algebraically closed field of characteristic two, Donkin's tilting module conjecture holds for all restricted labels of that kernel if and only if n ≤ 6. For the first kernel the zero label fails in every rank n ≥ 7. In SL(8), the restriction of T(2ρ) contains exactly two copies of the projective cover with Dynkin label 1100011. We compute projective and rational tilting multiplicities from a single bilinear form on a weight space. Subtracting the contributions of lower tilting summands proves the positive result in rank six and isolates the two copies in rank seven. A comparison on a Levi face gives at least 2 × C(n+1, 8) copies at the corresponding label in every larger rank.\n\nThe partial Stage-1 archive Donkin-lean4-stage1-v102.tar.gz covers algebra, matrix ranks, mask separation and conditional reductions in Donkin, with no complete Lean 4 proof of any numbered result because the rational representation theory remains on paper.",
+  "description": "For each r ≥ 1, Donkin's tilting module conjecture holds for all 2^r-restricted labels of SL(n+1) over an algebraically closed field of characteristic two exactly for 1 ≤ n ≤ 6. In larger ranks it fails at zero for every r. Seven consecutive zeros in the highest binary digit of the label suffice for failure. The proportion of failures tends to one uniformly in r. For SL(8), the first-kernel restriction of T(2ρ) contains precisely two copies of the projective cover labelled 1100011. Comparing a bilinear form with its restriction to rational highest vectors separates the contribution of the top tilting summand. We also obtain induced modules without good (2,r)-filtrations in every rank at least seven and for all r ≥ 1.\n\nVersion 1.1.0 extends the first-kernel multiplicity calculation to arbitrary lower digits, proves equality in dimension ten, and adds the filtration obstruction. The two Python programs check the finite calculations. The Stage-1 companion preserves the earlier Lean 4 evidence. It gives partial coverage of ten of the fourteen numbered results and no full proof of a numbered result. The extra calculations for Section 9 are outside the formalization.",
   "keywords": [
     "tilting modules",
     "Frobenius kernels",
     "Steinberg module",
     "special linear groups",
-    "modular representation theory"
+    "modular representation theory",
+    "good filtrations"
   ],
   "language": "eng",
   "related_identifiers": [
     {
       "identifier": "https://github.com/zxcipo753/exact-rank-threshold-donkin-tilting-conjecture-type-a-char-two",
       "scheme": "url",
-      "relation": "isIdenticalTo"
+      "relation": "isSupplementedBy"
     }
   ]
 }

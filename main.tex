@@ -11,6 +11,7 @@
 \DeclareMathOperator{\St}{St}
 \DeclareMathOperator{\Hom}{Hom}
 \DeclareMathOperator{\Dist}{Dist}
+\DeclareMathOperator{\Ext}{Ext}
 \DeclareMathOperator{\rk}{rank}
 \DeclareMathOperator{\im}{im}
 \newcommand{\wt}[1]{\ensuremath{\mathtt{#1}}}
@@ -35,16 +36,12 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-For each Frobenius kernel of \(\SL_{n+1}\) over an algebraically closed field of characteristic two, Donkin's tilting module conjecture holds for all restricted labels of that kernel if and only if \(n\le 6\).
-For the first kernel the zero label fails in every rank \(n\ge 7\).
-In \(\SL_8\), the restriction of \(T(2\rho)\) contains exactly two copies of the projective cover with Dynkin label \(\wt{1100011}\).
-We compute projective and rational tilting multiplicities from a single bilinear form on a weight space. Subtracting the contributions of lower tilting summands proves the positive result in rank six and isolates the two copies in rank seven.
-A comparison on a Levi face gives at least \(2\binom{n+1}{8}\) copies at the corresponding label in every larger rank.
+For every \(r \ge 1\), Donkin's tilting module conjecture holds for all \(2^r\)-restricted labels of \(\SL_{n+1}\) over an algebraically closed field of characteristic two exactly when \(1 \le n \le 6\). In larger ranks the zero label fails for every \(r\). Seven consecutive zeros in the top binary digit suffice, so the fraction of failing labels tends to one uniformly in \(r\). For \(\SL_8\) the first-kernel restriction of \(T(2\rho)\) contains exactly two copies of the projective cover labelled \wt{1100011}. We isolate them by restricting a bilinear form to rational highest vectors and subtracting lower tilting contributions. We also exhibit costandard modules without good \((2,r)\)-filtrations for all \(n \ge 7\) and \(r \ge 1\).
 \end{abstract}
 
 \section{Introduction}
 
-Let \(G=\SL_N(k)\), where \(k\) is algebraically closed of characteristic two, and write \(n=N-1\). Fix the diagonal torus \(T\) and upper triangular positive roots. Let \(\rho\) be the half-sum of positive roots, \(w_0\) the longest Weyl group element and \(\omega_i\) the fundamental weights. Write \(X_r\) for the dominant weights with all Dynkin coefficients less than \(2^r\). For \(\lambda\in X_r\), let \(Q_r(\lambda)\) be the projective cover of the simple \(L(\lambda)\) on the \(r\)th Frobenius kernel \(G_r\). Donkin's conjecture \cite{D} specifies a rational lift of this cover among the indecomposable tilting modules \(T(\tau)\).
+Let \(G=\SL_N(k)\), where \(k\) is algebraically closed of characteristic two, and write \(n=N-1\ge1\). Fix the diagonal torus \(T\) and upper triangular positive roots. Let \(\rho\) be the half-sum of positive roots, \(w_0\) the longest Weyl group element and \(\omega_i\) the fundamental weights. Write \(X_r\) for the dominant weights with all Dynkin coefficients less than \(2^r\). For \(\lambda\in X_r\), let \(Q_r(\lambda)\) be the projective cover of the simple \(L(\lambda)\) on the \(r\)th Frobenius kernel \(G_r\). Donkin's conjecture \cite{D} specifies a rational lift of this cover among the indecomposable tilting modules \(T(\tau)\).
 
 \begin{theorem}\label{th:main}
 For each \(r\ge 1\) the assertion
@@ -52,8 +49,7 @@ For each \(r\ge 1\) the assertion
  T\big(2(2^r-1)\rho+w_0\lambda\big)\res_{G_r}
        \simeq Q_r(\lambda)\qquad\text{for every }\lambda\in X_r
 \end{equation}
-holds exactly for \(1\le n\le 6\). For \(n\ge 7\) one may take
-\(\lambda=(2^{r-1}-1)\rho\) as a counterexample.
+holds exactly for \(1 \le n \le 6\). For \(n \ge 7\) it fails at \(\lambda = 0\) and at \(\lambda = (2^{r-1}-1)\rho\).
 \end{theorem}
 
 For \(G_1\) we identify an extra projective in \(T(2\rho)\), including its torus shift. We write strings in the order \(\omega_1,\ldots,\omega_n\), and use \([M:P]_\oplus\) for the multiplicity of an indecomposable direct summand. The module \(\hq(\mu)\) is the \(G_1T\)-cover with socle \(L(\mu)\), and \(k_{2\nu}\) has torus weight \(2\nu\) and trivial \(G_1\)-action.
@@ -65,25 +61,22 @@ Suppose \(N\ge 8\). Set \(\omega_8=0\) when \(N=8\) and put
  [T(2\rho)\res_{G_1T}:\hq(\mu)\otimes k_{2\omega_8}]_\oplus&=2,\label{eq:hat}\\
  [T(2\rho)\res_{G_1}:Q_1(\mu)]_\oplus&\ge 2\binom N8.\label{eq:bound}
 \end{align}
-Equality holds in \eqref{eq:bound} for \(N=8\), for odd \(N\), and for \(N>16\).
+Equality holds in \eqref{eq:bound} for every \(N \ge 8\) outside \(N = 12,14,16\).
 \end{theorem}
 
-These copies occur in addition to \(Q_1(0)\). For \(N=10,12,14,16\) we leave open whether other shifts increase the multiplicity in \eqref{eq:bound}. Failure of the specified lift leaves open the possibility of a different rational lift.
+For \(\lambda \in X_r\) write \(\lambda = \sigma + 2^{r-1}\tau\) with \(\tau \in X_1\) and \(0 \le \sigma_i < 2^{r-1}\). Failure follows whenever seven consecutive coordinates of \(\tau\) vanish. The reason is that a specified socle multiplicity survives each change of the lower digits. For \(\tau = 0\) the copies in \eqref{eq:bound} persist at \(\sigma + 2^{r-1}\mu\), in addition to \(Q_r(\sigma)\). In each of the three exceptional dimensions only one further orbit of shifts can contribute to \eqref{eq:bound}.
 
 \subsection*{Background and the multiplicity problem}
-Bendel, Nakano, Pillen and Sobaje proved the conjecture for \(A_1,A_2,A_3\) at all primes \cite[\S5]{I} and established the general bound \(p\ge 2h-4\) in terms of the Coxeter number \cite[Theorem 3.5.1]{III}. Their Levi subgroup argument \cite[Theorems 2.5.1 and 2.6.1]{II} propagates failures to larger diagrams. In type \(A\) they also relate the conjecture to composition multiplicities for Schur algebras \cite[\S5.3]{R}. The uniform prime bound does not reach either of the two adjacent ranks considered here, where \(h=7,8\).
 
-Bendel, Nakano, Pillen and Sobaje verified the case \(A_4\) at \(p=2\) in \cite[Theorem 5.1.1]{IV}. Their Conjecture~4.2.1 predicts validity in type \(A\) at every prime. We use neither that calculation nor the Levi coefficient comparison of their Proposition~5.2.1.
+Bendel, Nakano, Pillen and Sobaje proved the conjecture for \(A_1,A_2,A_3\) at all primes \cite[\S5]{I} and established the bound \(p \ge 2h - 4\) for Coxeter number \(h\) \cite[Theorem 3.5.1]{III}. Their Levi argument \cite[\S\S2.5--2.6]{II} propagates failures. For the Schur algebra criterion see \cite[\S5.3]{R}. Their preprint \cite[Theorem 5.1.1]{IV} treats \(A_4\) at \(p = 2\) and its Conjecture 4.2.1 predicts validity in type \(A\) at every prime. We use neither that calculation nor their Proposition 5.2.1.
 
-Peng and Wu proved the rank threshold in characteristic three and the case \(A_5\) in characteristic two \cite[Theorem 2]{PW}. We rederive the projection, transfer and pairing of \cite[\S3, Lemmas 3--5]{PW} in characteristic two. The calculation in rank six gives the smaller ranks by descent. In rank seven we isolate the contribution of \(T(2\rho)\) by excluding all other intermediate labels except one.
+Peng and Wu \cite[Theorem 2]{PW} obtained the threshold in characteristic three and verified \(A_5\) in characteristic two. We derive the projection, transfer and pairing of \cite[\S3]{PW} here at \(p = 2\). The new comparisons are in ranks six and seven. Failure of a prescribed tilting lift leaves the existence of other rational lifts undecided. Bendel, Nakano, Pillen and Sobaje \cite[Theorem 5.5.1]{BS} show that a lift having a good or a Weyl filtration must be tilting. We use this result only for context.
 
-To see the issue with counting, consider \(\SL_8\). In the whole Steinberg square there are 132 copies of the projective in \eqref{eq:hat}. Exactly 98 come from rational summands with the same highest weight as this projective. Four further summands each contribute eight copies, the dimension of the diagonal subspace of \(\operatorname{End}(k^8)\). The difference
-\[
-                     132-98-4\cdot8=2
-\]
-belongs to \(T(2\rho)\) only after we exclude every other possible contributor. In rank six there are seven comparisons up to symmetry where the first two counts differ. In each of them the corresponding subtraction leaves zero.
+The difficulty is that both rational and infinitesimal decompositions contribute to the count. On a weight space of the second tensor factor we obtain one symmetric form. Its rank counts projectives. Restricting both arguments to the kernel of the higher simple-root operators counts rational tilting summands.
 
-We first derive the two counts and a triangular subtraction formula. Sections~\ref{sec:seven} and~\ref{sec:eight} give the two finite calculations. Section~\ref{sec:face} compares individual multiplicities on a Levi face and proves both theorems. The last section describes the exact arithmetic and a separate certificate for an obstruction to extending maps.
+For \(\SL_8\) these two counts at the indicated projective are 132 and 98. Four other rational summands each contribute eight, the dimension of the diagonal in \(\operatorname{End}(k^8)\). Only after excluding every other contributor can we assign \(132 - 98 - 4\cdot 8 = 2\) to \(T(2\rho)\). For the 36 top-weight representatives in rank six all seven discrepancies cancel.
+
+Sections~\ref{sec:labels}--\ref{sec:eight} establish these counts and Section~\ref{sec:face} passes to other ranks and kernels. In Sections~\ref{sec:check}--\ref{sec:fil} a one-dimensional obstruction to extending maps shows that \(\nabla(\wt{1122211})\) for \(\SL_8\) has no good \((2,1)\)-filtration. This argument requires control of every socle multiplicity space, even those away from the distinguished label.
 
 \section{Projective labels and highest weights}\label{sec:labels}
 
@@ -94,7 +87,7 @@ For the first kernel put \(S=\rho\), \(\St=L(S)\), and \(\cT_x=T(S+x)\) for \(x\
 \]
 Here \(\nu\) need not be dominant. We call \(d\) the restricted part of \(y\) and \(\nu\) its shift. The involution \(d\mapsto\lambda_d\) gives \(2S+w_0\lambda_d=S+d\). Thus \eqref{eq:tmc} for \(r=1\) asks whether \(\cT_d\) restricts to \(Q_1(\lambda_d)\).
 
-We use the distribution algebras, linkage principle, Steinberg tensor product theorem and description of the projective-injectives for \(G_1T\) in \cite[Parts I and II]{J}. In particular \(P_y\) restricts to \(Q_1(\lambda_d)\). We use the closure of tilting modules under tensor products and summands \cite{D,J}. The Steinberg module is \(G_1\)-projective, and its restriction to either unipotent kernel \(U_1^\pm\) is free of rank one. For any rational \(V\), the tensor \(\St\otimes V\) is \(G_1T\)-projective. Tensoring preserves \(G_1\)-projectivity by adjunction, and taking \(T\)-invariants on the resulting Hom spaces is exact. Taking the summand of highest weight \(S+x\) in \(\St\otimes T(x)\) proves this projectivity for every \(\cT_x\).
+We use the distribution algebras, linkage principle, Steinberg tensor product theorem and description of the projective-injectives for \(G_1T\) in \cite[Parts I and II]{J}. In particular \(P_y\) restricts to \(Q_1(\lambda_d)\). We use the closure of tilting modules under tensor products and summands \cite{D,J}. The Steinberg module is \(G_1\)-projective, and its restriction to either unipotent kernel \(U_1^\pm\) is free of rank one. For finite-dimensional rational \(V\), \(\St\otimes V\) is \(G_1T\)-projective. Tensoring preserves \(G_1\)-projectivity by adjunction, and taking \(T\)-invariants on the resulting Hom spaces is exact. Taking the summand of highest weight \(S+x\) in \(\St\otimes T(x)\) proves this projectivity for every \(\cT_x\).
 
 \begin{lemma}\label{lem:labels}
 The highest weight of \(P_y\) is \(S+y\), with multiplicity one. For a rational \(G\)-module \(Y\) projective over \(G_1\), the multiplicity of \(P_{d+2\nu}\) in \(Y\) is constant on Weyl orbits of \(\nu\). If \(P_y\) occurs in \(\cT_x\), then
@@ -108,7 +101,7 @@ where \(W\) is the Weyl group, \(Q\) the root lattice, and \(\le\) the root orde
 Let \(F_0\) be the product of all negative root vectors, each used once in a fixed order. By the restricted Poincar\'e--Birkhoff--Witt (PBW) basis this spans the weight \(-2S\) line of \(\Dist(U^-_1)\). Multiplication by any negative root vector kills it on either side. The baby Verma module of highest weight \(S+y\) is regular over this algebra. Its unique \(U^-_1\)-fixed line is the image of \(F_0\) on the generator. Every nonzero submodule contains the line, since a finite unipotent group scheme has nonzero invariants on any nonzero module. The socle is therefore simple. Its lowest weight
 \(y-S=w_0\lambda_d+2\nu\) identifies it with \(L(\lambda_d)\otimes k_{2\nu}\).
 
-The socle inclusion extends to an embedding of the baby Verma module into \(P_y\) by injectivity and essentiality. Conversely any maximal weight vector of \(P_y\) generates a quotient of a baby Verma module containing the socle of \(P_y\). The drop from that vector to the lowest socle line is at most \(2S\), by PBW. Thus its weight is at most \(S+y\). At equality only \(F_0\) can effect this drop, so \(F_0\) is injective on that weight space with image in the lowest line.
+The socle inclusion extends to an embedding of the baby Verma into \(P_y\) by injectivity and essentiality. Conversely any maximal weight vector of \(P_y\) generates a baby Verma quotient containing the socle. The drop to its lowest line is at most \(2S\) by PBW, so the weight is at most \(S+y\). At equality only \(F_0\) effects this drop. It sends each nonzero vector there to a nonzero multiple of the lowest socle vector, giving the asserted multiplicity.
 
 The multiplicity at shift \(\nu\) equals the weight multiplicity at \(2\nu\) in the rational conjugation module \(\Hom_{G_1}(L(\lambda_d),Y)\). This gives the symmetry. Finally \(S+y\) is the highest weight of a simple \(G_1T\)-factor. A rational simple \(L(t_0+2t_1)\), with \(t_0\) restricted, has such factors of highest weights \(t_0+2\xi\) for weights \(\xi\) of \(L(t_1)\). These differ from \(t_0+2t_1\) by elements of \(2Q\). Rational linkage for \(\cT_x\) now gives \eqref{eq:linked}, since \(S+\rho=2\rho\) and \(w\rho-\rho\in Q\) for \(w\in W\).
 \end{proof}
@@ -117,7 +110,7 @@ In a rational tilting module projective over \(G_1\), every indecomposable ratio
 \begin{equation}\label{eq:unit}
   [\cT_x\res_{G_1T}:P_x]_\oplus=1.
 \end{equation}
-To exclude other summands it suffices to test dominant \(y<x\) in \eqref{eq:linked}.
+For restricted \(x\), testing dominant \(y < x\) in \eqref{eq:linked} suffices, since the top shift has singleton orbit.
 
 For these tests lift \(x\) to the decreasing integer tuple with successive differences \(x_i\) and last entry zero. Lift \(y\) to the same total by a constant translation, possible exactly when \(x-y\in Q\). Dominance compares prefix sums. Membership in the orbit in \eqref{eq:linked} compares the multisets of parities of entries. Indeed after a suitable permutation the difference is twice an integral tuple of sum zero. This test also applies when \(N\) is even.
 \section{Two multiplicities from one form}\label{sec:form}
@@ -216,7 +209,7 @@ Choose \(V\) with highest weight \(x\) of multiplicity one and all weights at mo
 \begin{equation}\label{eq:tri}
           m(x,y)=r_y-g_y-\sum_{y<z<x}g_z\,m(z,y).
 \end{equation}
-Only dominant \(z\) linked to \(x\) need be considered, by rational linkage. When \(x\) is restricted, write \(z=d+2\nu\). The height \(\pair{d}{2\rho^\vee}\) is at most that of \(z\), strictly below that of \(x\). Thus in an induction proving \eqref{eq:tmc} for restricted tops, Lemma~\ref{lem:tensor} applies at every such \(d\). For \(y=a+2\eta\) a term then vanishes unless \(d=a\) and \(\eta\le\nu\), in which case its contribution is \(g_z\dim T(\nu)_\eta\). The induction starts with no proper lower labels. This reasoning is used in rank six. In rank seven we instead bound the possible contributors before using the conditional formula.
+If \(m(z,y) > 0\), then \(z\) is linked to \(y\) and hence to \(x\) by Lemma~\ref{lem:labels}. When \(x\) is restricted, write \(z=d+2\nu\). The height \(\pair{d}{2\rho^\vee}\) is at most that of \(z\), strictly below that of \(x\). Thus in an induction proving \eqref{eq:tmc} for restricted tops, Lemma~\ref{lem:tensor} applies at every such \(d\). For \(y=a+2\eta\) a term then vanishes unless \(d=a\) and \(\eta\le\nu\), in which case its contribution is \(g_z\dim T(\nu)_\eta\). The induction starts with no proper lower labels. This reasoning is used in rank six. In rank seven we instead bound the possible contributors before using the conditional formula.
 
 \begin{lemma}\label{lem:wedge}
 Let \(E=k^N\), \(1\le j<N\), and put \(\omega_N=0\). Then
@@ -248,7 +241,7 @@ The enumeration and rank calculation of Section~\ref{sec:check} give 102 compari
 \begin{array}{c@{\qquad}ccccc}
 \toprule
 \eta &\wt{000000}&\wt{000001}&\wt{000010}&\wt{010000}&\wt{100000}\\
-\nu  &\wt{100001}&\wt{100010}&\wt{100100}&\wt{001001}&\wt{010001}\\
+\nu &\wt{100001}&\wt{100010}&\wt{100100}&\wt{001001}&\wt{010001}\\
 \dim T(\nu)_\eta &6&6&4&4&6\\
 \bottomrule
 \end{array}
@@ -286,7 +279,7 @@ Now \(N=8\) and \(Y=\St\otimes\St\). Put
  x=S=\wt{1111111},\quad a=\wt{0011100},\quad
  \theta=\omega_1+\omega_7,\quad b=a+2\theta=\wt{2011102}.
 \]
-We require only two weight spaces of the second Steinberg factor. The ranks in \eqref{eq:ranks} and \eqref{eq:border} are
+For Proposition~\ref{prop:eight} we need the following two rows of \eqref{eq:ranks} and \eqref{eq:border} for the second factor.
 \begin{equation}\label{eq:two}
 \begin{array}{@{}crrrrr@{}}
 \toprule
@@ -341,7 +334,7 @@ Suppose \(z=d+2\nu\) with \(\nu\ne0\) and \(m(z,a)>0\). By the unconditional sum
 \[
              d\ge a+2\xi^+,\qquad x\ge z\ge a+2(\xi^++\nu).
 \]
-Since \(\nu+\xi\in Q\), also \(\nu+\xi^+\in Q\). Consequently \(a+2(\xi^++\nu)\) belongs to \([a,x]_{\rm link}\). The only elements of this interval congruent to \(a\) modulo twice the weight lattice are \(a,b\). The sum \(\xi^++\nu\) is nonzero, so it must equal \(\theta\).
+Now \(\nu + \xi \in Q\), so \(\nu + \xi^+ \in Q\). A dominant root-lattice weight is nonnegative in root order by the prefix test. Thus \(a + 2(\xi^+ + \nu)\) lies in the interval. Only \(a,b\) there agree with \(a\) modulo twice the weight lattice. Since \(\nu\) is nonzero, \(\xi^+ + \nu = \theta\).
 
 It remains to consider \([b,x]_{\rm link}\). Removing \(b,x\) leaves
 \[
@@ -380,6 +373,24 @@ For the two Steinberg tensors, Proposition~\ref{prop:ranks} now gives equal \(r_
 and use the corresponding identity in dimension \(M\). Since \(g_u=1\), induction on the sum of the simple-root coefficients of \(u-v\) cancels the terms \(t<u\) and proves the result. The initial case is \eqref{eq:unit}.
 \end{proof}
 
+\begin{corollary}\label{cor:faces}
+Let \(J\) be any set of simple nodes and let \(C\) run through its connected components. If \(u,v\) are dominant and \(u-v\) is a nonnegative integral sum of simple roots in \(J\), then
+\[
+  m_N(u,v) = \prod_C m_{|C|+1}(u_C,v_C),
+\]
+where subscripts on weights select the indicated Dynkin coordinates.
+\end{corollary}
+
+\begin{proof}
+The interval argument of Proposition~\ref{prop:face} gives the product of the component intervals. A column of height \(i\) can vary only in the block of indices cut by \(i\). Indeed its prefix counts are fixed at all cuts outside \(J\). For a component \([s,t]\) and \(s \le i \le t\) it contains all indices before \(s\) and an arbitrary \((i-s+1)\)-subset of \([s,t+1]\). All columns with \(i\) outside \(J\) are fixed.
+
+Thus the face spaces and forms are tensor products. The surviving factors of \(D\) act within the blocks and commute across blocks. The common kernel of the higher raising maps is the tensor product of the component kernels, as one sees by choosing a complement in each factor. Both ranks therefore multiply. Expanding the product of the component sums for \(r\) and cancelling terms below the top as in Proposition~\ref{prop:face} proves the formula.
+\end{proof}
+
+In particular a proper drop supported on components of at most six nodes contributes zero at a restricted top. Indeed, a component with nonzero drop gives zero by Proposition~\ref{prop:seven} and descent along Proposition~\ref{prop:face}. For descent, append zeros to a smaller restricted top and subtract the same simple roots with the same coefficients. Dominance at the new nodes is automatic.
+
+More generally, suppose a restricted \(u\) is one on each of \(b\) disjoint strings of seven nodes, with at least one intervening node between strings. Subtract the drop \((2,3,3,3,3,3,2)\) in simple roots on each string. The resulting \(v\) is dominant, with \wt{0011100} on each string and an increase by two per adjacent string at each outside node. Thus \(m_N(u,v) = 2^b\) by Corollary~\ref{cor:faces} and Proposition~\ref{prop:eight}. For \(N = 8b\) and \(u = \rho\), packing the strings into consecutive blocks of eight indices gives shift \(2(\omega_8 + \cdots + \omega_{8(b-1)})\), with the empty sum zero. Its orbit alone contributes \(2^b(8b)!/(8!)^b\) copies after forgetting the torus.
+
 \begin{proof}[Proof of Theorem~\ref{th:extra}]
 Proposition~\ref{prop:eight} treats \(N=8\). For \(N>8\) set \(u=S_N\) and
 \[
@@ -393,19 +404,41 @@ To decide when these shifts exhaust the label, suppose \(d+2\nu\le u\) with \(\n
 \[
                             t=(16-2|\nu|)/N.
 \]
-Its last entry is then \(-t\le0\) by root order. For odd \(N>8\), \(t\) is even and \(0\le t<2\). For \(N>16\), \(0\le t<1\). In either case \(t=0\) and \(|\nu|=8\). The lift of \(\nu\) then vanishes after index eight, so all prefix sums of the difference from index eight onward are zero. The drop is supported on \(J=\{1,\ldots,7\}\). By Proposition~\ref{prop:face} and the full shift count in rank seven, a nonzero contribution requires \(\bar\nu=0\). Since \(|\nu|=8\), this forces \(\nu=\omega_8\).
+Its last entry is then \(-t\le0\) by root order. As \(N>8\), we have \(0\le t<2\), and \(t=1\) requires \(N\) even and \(N\le16\). For \(t=0\) we have \(|\nu|=8\). The lift of \(\nu\) then vanishes after index eight, so all prefix sums of the difference from index eight onward are zero. The drop is supported on \(J=\{1,\ldots,7\}\). By Proposition~\ref{prop:face} and the full shift count in rank seven, a nonzero contribution requires \(\nu\) to vanish on \(J\). Since \(|\nu|=8\), this forces \(\nu=\omega_8\).
+
+For \(t = 1\), let \(w\) be the decreasing lift of \(\nu\) ending in zero. The first prefix inequality gives \(4 - 2w_1 - 1 \ge 0\), so \(w\) is a column of size \(j = 8 - N/2\). The sole candidate is \(\nu = \omega_j\), with \(\omega_0 = 0\). At \(N = 10\) the drop in simple roots is
+\[
+  (1,1,0,1,2,3,3,2,1).
+\]
+Its two components have ranks two and six, so the multiplicity vanishes. At \(N = 12,14,16\) the excess in \eqref{eq:bound} is thus an undetermined nonnegative multiple of the orbit size, respectively \(66,14,1\).
+\end{proof}
+
+Write \(B_r(\lambda)\) for the tilting module in \eqref{eq:tmc} and \(\St_r = L((2^r-1)\rho)\). As the top summand of \(\St_r \otimes T((2^r-1)\rho + w_0 \lambda)\), it is projective on \(G_r\). Write \(c_r(\lambda,\gamma)\) for the multiplicity of \(Q_r(\gamma)\) in this restriction.
+
+\begin{lemma}\label{lem:digit}
+For \(r \ge 2\), \(\varepsilon \in X_1\) and \(\lambda,\gamma \in X_{r-1}\), one has
+\[
+  c_r(\varepsilon+2\lambda,\varepsilon+2\gamma) = c_{r-1}(\lambda,\gamma).
+\]
+\end{lemma}
+
+\begin{proof}
+Put \(d = S + w_0 \varepsilon\) and \(B_{r-1}(\lambda) = T(\nu)\). Then \(B_r(\varepsilon+2\lambda) = \cT_{d+2\nu}\) is a summand of \(\cT_d \otimes T(\nu)^{[1]}\) by Lemma~\ref{lem:tensor}. The rational module \(\Hom_{G_1}(L(\varepsilon),\cT_d)\) is a trivial line. Indeed \eqref{eq:unit} supplies the line, and a dominant shift \(\eta\) with \(d + 2\eta \le d\) must be zero by pairing with \(2\rho^\vee\). Compare \cite[Proposition 4.1.3]{S}. On the tensor the same functor gives the indecomposable module \(T(\nu)^{[1]}\). By \eqref{eq:unit} at \(d+2\nu\) the top summand has nonzero image, hence carries the whole Hom space.
+
+Now \(L(\varepsilon+2\gamma) \simeq L(\varepsilon) \otimes L(\gamma)^{[1]}\). Taking \(G_r/G_1\)-maps from \(L(\gamma)^{[1]}\) into this Hom space and undoing the twist gives \(\Hom_{G_{r-1}}(L(\gamma),B_{r-1}(\lambda))\). By adjunction its dimension is the required socle multiplicity on both sides.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{th:main}]
-For \(r=1\), Proposition~\ref{prop:seven} gives the assertion in rank six. If it failed for \(\SL_M\) with \(M<7\), Lemma~\ref{lem:labels} would give a restricted top \(x\) and a dominant \(y<x\) with \(m_M(x,y)>0\). Extend \(x\) by zeros to a restricted top \(u\) for \(\SL_7\) and subtract the same simple-root combination as in \(x-y\), obtaining a dominant \(v<u\). Proposition~\ref{prop:face} contradicts Proposition~\ref{prop:seven}. For \(N\ge8\), Theorem~\ref{th:extra} and \eqref{eq:unit} give a nontrivial decomposition at \(\lambda=0\).
+Proposition~\ref{prop:seven} and descent prove the first-kernel assertion in ranks at most six. Iterate Lemma~\ref{lem:tensor} in these ranks. Only the prescribed lowest digit occurs in the socle, so Lemma~\ref{lem:digit} gives the assertion by induction, as in \cite[Proposition 2.2.2]{I}.
 
-Validity for all first-kernel labels implies validity for every higher kernel by \cite[Proposition 2.2.2]{I}. In the other direction fix \(r>1\), put \(q=2^{r-1}\) and take \(\lambda=(q-1)\rho\in X_r\). The tilting module in \eqref{eq:tmc} is
+For \(q = 2^{r-1}\) and \(0 \le \sigma_i < q\), iteration gives
 \[
-      T((3q-1)\rho)\simeq\St_{r-1}\otimes T(2\rho)^{[r-1]},
-      \qquad \St_{r-1}=L((q-1)\rho),
+  c_r(\sigma +q\tau,\sigma +q\gamma) = c_1(\tau,\gamma)\qquad (\tau,\gamma \in X_1).
 \]
-by the Steinberg tensor formula \cite[Lemma E.9]{J}. The nontrivial \(G_1\)-decomposition of \(T(2\rho)\) pulls back along \(G_r\to G_1^{(r-1)}\) after twisting and remains a nontrivial direct sum on tensoring with \(\St_{r-1}\). Thus the stated label fails for this \(r\).
+This transfers \eqref{eq:bound} with \(\tau = 0\), together with \(c_r(\sigma,\sigma) = 1\). Take \(\sigma = 0\) or \(\sigma = (q-1)\rho\). More generally a run of seven zeros in \(\tau\) gives seven ones in \(S + w_0 \tau\) in reversed positions. The single-string construction gives an extra projective with different restricted part. This proves the asserted failure for every choice of the lower digits.
 \end{proof}
+
+The fraction of labels satisfying the conjecture is at most \(a_n / 2^n \le (127/128)^{\lfloor n/7\rfloor}\), uniformly in \(r\). Here \(a_n\) counts top words avoiding seven consecutive zeros, so each disjoint block of seven bits has at most 127 choices. Counting terminal zeros gives \(a_i = 2^i\) for \(0 \le i < 7\) and \(a_n = a_{n-1} + \cdots + a_{n-7}\) thereafter.
 \section{Finite verification}\label{sec:check}
 
 All matrices in the computations are defined over \(\F_2\), so their ranks are unchanged by extension to \(k\). The accompanying program \texttt{verify.py} constructs the matrices from root actions. Its two text files record outputs for comparison. We describe the construction and then explain the additional information contained in the rank-seven certificate.
@@ -453,7 +486,7 @@ has cokernel of dimension \(r_d-f_d-h_d\).
 \begin{proof}
 Send the baby Verma generator to the highest vector \(u\) of \(\Delta(S+d)\). Its lowest socle vector survives, since under the highest-vector map to \(\St\otimes L(d)\), the coefficient of \(s_-\) in the image of \(F_0u\) is a highest vector of \(L(d)\). This gives a \(G_1T\)-inclusion of the simple socle.
 
-The line of \(F_0\) in \(\Dist(U^-_1)\) is fixed by conjugation by \(U^-\), which preserves the integral line and has no nontrivial characters. Thus \(F_0\) commutes with the negative divided powers. Order its factors with \(F_i\) on the right, possible up to a nonzero scalar by PBW. Commuting \(F_i^{(2^e)}\) past \(F_0\) combines the rightmost factors into a multiple of \(F_i^{(2^e+1)}\), which kills \(u\) since \(1+d_i\le2\). Hence \(F_0u\) is fixed by \(U^-\). Evaluation of a \(G_1\)-map on a lowest vector of \(L(\lambda_d)\) is injective and \(U^-\)-equivariant. The inclusion is therefore a weight-zero \(U^-\)-fixed vector in the rational Hom space. Such a vector is \(G\)-fixed by the lowest-weight universal property at zero.
+The integral line of \(F_0\) is stable under conjugation by \(U^-\) and thus fixed, since this group has no nontrivial characters. Hence \(F_0\) commutes with the negative divided powers. The first powers kill \(F_0 u\). For \(e \ge 1\) order the factors with \(F_i\) last by PBW. Moving \(F_i^{(2^e)}\) past \(F_0\) then yields a multiple of a product ending in \(F_i^{(2^e+1)}\), which kills \(u\) since \(1+d_i \le 2\). Hence \(F_0u\) is fixed by \(U^-\). Evaluation of a \(G_1\)-map on a lowest vector of \(L(\lambda_d)\) is injective and \(U^-\)-equivariant. The inclusion is therefore a weight-zero \(U^-\)-fixed vector in the rational Hom space. Such a vector is \(G\)-fixed by the lowest-weight universal property at zero.
 
 By the proof of Proposition~\ref{prop:ranks}, the maps on the socle into \(Y\) respecting \(G_1T\) identify with \(\im D\) by lowest-line projection. The opposite-chamber calculation with negative divided powers identifies the \(U^-\)-fixed ones with \(\im D\cap\ker F\). As before, weight zero makes these exactly the rational maps. This space has dimension \(r_d-f_d\). Maps extending to the Weyl module have image \(D(\ker K)\), of dimension \(h_d\).
 \end{proof}
@@ -464,12 +497,78 @@ At \(a\) in \eqref{eq:two}, \(f_a=28\), so the target dimension is \(132-28=104\
 \]
 Indeed the program uses the stack of \((E_i^{(q)}:V_{a-q\alpha_i}\to V_a)^\tr Z\) for \(q=2^e\), \(e\ge1\), which differs from \(FD\) by invertible form matrices on its targets. The equations show directly that \(Dv\) cannot equal \(Dw\) for \(w\in\ker K\), since then \(\ell v=\gamma Zw=\alpha Kw=0\). This certifies nonextension without attributing the defect to a given rational summand.
 
-The program checks the finite ranks, interval lists, subtractions and mask identities. The interpretation of the ranks, the comparison for arbitrary \(N\) and the passage to higher kernels are mathematical arguments in the preceding sections.
+The finite checks concern ranks, interval lists, subtractions and mask identities. The interpretation of the ranks and the passage to arbitrary ranks and kernels are proved above. We now use the obstruction to detect failure of a filtration.
+
+\section{Failure of a good \texorpdfstring{\((2,r)\)}{(2,r)}-filtration}\label{sec:fil}
+
+Let \(X = T(2\rho)\) for \(\SL_8\). For each \(\xi \in X_1\) set \(M_\xi = \Hom_{G_1}(L(\xi),X)^{[-1]}\), where \([-1]\) denotes untwisting. We first control the possible weights of these rational multiplicity spaces. This takes just three more rows of the calculation for the Steinberg square.
+
+\begin{lemma}\label{lem:soc}
+Every \(M_\xi\) is a direct sum of trivial modules and fundamental exterior powers.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:labels} we need only consider the dominant shifts of labels \(y\) linked to and below \(S\). Of the 65 labels including \(S\), 22 have shift with sum of Dynkin coefficients at least two. In 20 cases a simple root is missing from the drop, so Corollary~\ref{cor:faces} and rank six exclude them. The other two are \(z_1,z_2\) in the following notation.
+\[
+  d = \omega_4,\qquad \beta_i = \omega_i + \omega_{8-i},\qquad z_i = d + 2\beta_i\qquad (1 \le i \le 3).
+\]
+Here are the ranks from \eqref{eq:ranks} and \eqref{eq:border} with \(V = \St\). The script \texttt{verify\_filtration.py} checks the list and these ranks.
+\[
+\begin{array}{@{}crrrrr@{}}
+\toprule
+y & \dim V_y & \kappa & r_y & h_y & g_y\\
+\midrule
+\wt{2001002} & 3504 & 2024 & 804 & 408 & 340\\
+\wt{0201020} & 192 & 36 & 84 & 72 & 68\\
+\wt{0021200} & 4 & 0 & 4 & 4 & 4\\
+\bottomrule
+\end{array}
+\]
+
+As in Section~\ref{sec:eight}, the single column for \(d\) gives \(K = 0\) in every comparison, hence \(\cT_d\) restricts to \(P_d\). Lemma~\ref{lem:tensor} applies at the three \(z_i\). To compute the needed weights of \(T(\beta_i)\), use \(\bigwedge^i E \otimes \bigwedge^{8-i} E\) with \(E = k^8\). Its only possible dominant highest weights are \(\beta_j\) for \(0 \le j \le i\), with \(\beta_0 = 0\). Indeed its row counts are twos, ones and zeros in decreasing order.
+
+At \(\beta_j\) the basis is indexed by the \((i-j)\)-subsets of the \(8-2j\) singly occupied rows. Highest vectors have equal coefficients on subsets related by an adjacent exchange. These are all the equations, since every simple raising operator on two such rows identifies the two allocations with opposite choices, and a source row with one entry permits no higher divided power. The exchange graph is connected. In the orthonormal basis the all-ones vector has norm the number of subsets modulo two. This is the multiplicity of \(T(\beta_j)\) by the composition argument of Proposition~\ref{prop:ranks}.
+
+For \((i,j) = (2,1),(3,2),(3,1)\) the subset counts are \(6,4,15\). Thus the corresponding weight dimensions in \(T(\beta_i)\) are \(6,4,14\). In the last case one copy of \(T(\beta_1)\) splits off and none of \(T(\beta_2)\) does. The following contributions exhaust both projective counts.
+\[
+  84 = 68 + 4\cdot 4,\qquad 804 = 340 + 68\cdot 6 + 4\cdot 14.
+\]
+Hence \(m(S,z_2) = m(S,z_1) = 0\) by nonnegativity. The remaining dominant shifts are zero or fundamental. All composition factors of \(M_\xi\) are therefore simultaneously Weyl and induced modules. The Ext vanishing between these two classes splits the filtration.
+\end{proof}
+
+A good \((2,r)\)-filtration has sections \(L(\xi) \otimes \nabla(\nu)^{[r]}\) with \(\xi \in X_r\) and \(\nu\) dominant. The dual notion under transpose uses \(\Delta\) in place of \(\nabla\).
+
+\begin{theorem}\label{th:fil}
+For \(N \ge 8\) and \(r \ge 1\) put \(q = 2^{r-1}\). If seven consecutive Dynkin coordinates of a dominant weight \(\delta\) are those of
+\[
+  (2q-1)\rho_8 + q(\omega_3 + \omega_4 + \omega_5)
+\]
+in type \(A_7\), then \(\nabla(\delta)\) has no good \((2,r)\)-filtration, although \(\St_r \otimes \nabla(\delta)\) has a good filtration. Here \(\rho_8\) is the half-sum for \(\SL_8\).
+\end{theorem}
+
+\begin{proof}
+First take \(N = 8\) and \(r = 1\). We adapt \cite[\S6]{PW} without assuming a full decomposition of \(X\). Put \(D_0 = \Delta(S+a) = \Delta(\wt{1122211})\), \(\mu = \wt{1100011}\) and \(A = \cT_a\). The top inclusion \(D_0 \hookrightarrow A\) and Section~\ref{sec:eight} show that the \(G_1\)-socle of \(D_0\) is exactly the copy of \(L(\mu)\) in Lemma~\ref{lem:extension}.
+
+The one-dimensional cokernel of Section~\ref{sec:cert} belongs entirely to \(X\). Indeed, by Section~\ref{sec:eight} the only other summands of the Steinberg square contributing to the target are 98 copies of \(A\) and four of \(A \otimes \operatorname{End}(k^8)^{[1]}\). Each contributes one dimension to the rational target, since the invariants of the endomorphism module are the scalars. All these maps extend by the top inclusion, tensored in the second case with the identity matrix. Thus the target and image dimensions for \(X\) are \(104-102 = 2\) and \(103-102 = 1\). As \(X\) has a good filtration, the long exact sequence gives
+\[
+  \dim \Ext^1_G(D_0/L(\mu),X) = 1.
+\]
+
+On the other hand \(X\) is injective over \(G_1\), so the Lyndon--Hochschild--Serre spectral sequence and Lemma~\ref{lem:soc} give, for every \(\xi \in X_1\) and dominant \(\nu\),
+\[
+  \Ext^1_G(L(\xi) \otimes \Delta(\nu)^{[1]}, X) \simeq \Ext^1_G(\Delta(\nu), M_\xi) = 0.
+\]
+A Weyl \((2,1)\)-filtration of \(D_0\) would start with \(L(\mu)\), since the first section is semisimple over \(G_1\) and the socle is simple. The remaining sections would force the displayed nonzero extension group to vanish. Transpose duality now gives the assertion for \(\nabla(\wt{1122211})\).
+
+For \(\SL_8\) and \(r > 1\) the Steinberg identity gives \(\nabla(\delta) \simeq \St_{r-1} \otimes \nabla(\wt{1122211})^{[r-1]}\). All subquotients are isotypic of Steinberg type over \(G_{r-1}\). In any good \((2,r)\)-section the simple tensor product theorem therefore forces \(\xi = (q-1)\rho_8 + q\xi_1\) with \(\xi_1 \in X_1\). Apply the exact functor \(\Hom_{G_{r-1}}(\St_{r-1},-)\) and untwist \(r-1\) times. This would give the forbidden filtration with sections \(L(\xi_1) \otimes \nabla(\nu)^{[1]}\).
+
+For larger \(N\) take the top face on the chosen nodes \(J\) as in \cite[Theorem 2.4.1]{II}. Keeping the weight spaces whose drop from \(\delta\) is supported on \(J\) is exact. A section survives only if its own top is on this face. Then each tensor factor must stay on its top face, since both drops have nonnegative simple-root coefficients. These faces of a simple and an induced module are respectively simple and induced for the Levi, with highest weights restricted to \(J\) on its derived group \(\SL_8\). Thus the surviving sections would give the impossible filtration there. Finally both tensor factors in \(\St_r \otimes \nabla(\delta)\) have good filtrations, and this property is closed under tensor products.
+\end{proof}
 
 \section*{Formalization}
-The Lean~4 development \texttt{Donkin} proves the ranks of the supplied binary matrices and the corresponding restricted ranks over fields of characteristic two. In the original coordinates it verifies the four masks and proves that \(Zv\ne Zw\) for every \(w\in\ker K\). In adapted coordinates it proves that the quotient of the two nested images has dimension one. The Python checks construct the matrices from root actions and compare the two coordinate systems.
+The Lean 4 development \texttt{Donkin} verifies explicit binary ranks underlying Sections 5 and 6, the restricted ranks in characteristic two, the masks in the original coordinates and a one-dimensional quotient in adapted coordinates. The script \texttt{verify.py} constructs matrices from root actions. The companion script \texttt{coordinates.py} checks the change of basis.
 
-Lean also verifies the finite weight lists and parts of the Levi face argument. The rank-six induction assumes support, reversal symmetry, an expansion bound and the conditional tensor rule. The rank-seven subtraction assumes the multiplicity expansion, the identification of \(g_b\) with the measured rank and of \(m(b,a)\) with the diagonal dimension, bounds at the three restricted intermediate labels and a necessary condition for the other contributions. The interpretation of these data in terms of rational modules and the passage to higher kernels remain in the paper. None of the ten numbered results has a complete Lean proof.
+The rank-six induction assumes support, reversal symmetry, an expansion bound and the conditional tensor rule. The rank-seven argument assumes the expansion, the counts at \(b\), bounds at the three restricted intermediate labels and an occurrence condition. The development also treats weight lists and parts of the single-face argument. It does not cover the additional ranks in Section~\ref{sec:fil}, the product of faces, the new shift exclusions, the digit argument or the filtration theorem. No numbered result has a complete Lean proof.
 
 \section*{Author contributions and use of AI}
 \begingroup
@@ -518,6 +617,15 @@ American Mathematical Society, Providence, RI, 2003.
 
 \bibitem[PW]{PW}
 Q. Peng and P. Wu, \emph{A counterexample to Donkin's tilting module conjecture in type \(A\)}, preprint (2026), \doi{10.5281/zenodo.25737822}{doi:10.5281/zenodo.25737822}.
+
+\bibitem[BS]{BS}
+C.~P. Bendel, D.~K. Nakano, C. Pillen and P. Sobaje,
+\emph{Tilting shells and their applications to finite-dimensional \(G\)-modules},
+preprint (2026), \href{https://arxiv.org/abs/2612.42398}{arXiv:2612.42398}.
+
+\bibitem[S]{S}
+P. Sobaje, \doi{10.1090/proc/13926}{On \((p,r)\)-filtrations and tilting modules},
+\emph{Proc. Amer. Math. Soc.} \textbf{146} (2018), no.~5, 1951--1961.
 \end{thebibliography}
 \endgroup
 \end{document}
